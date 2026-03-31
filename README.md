@@ -69,7 +69,7 @@ Web app for tracking card game scores, built with Django.
 
 ---
 
-### [PieRebalancer](https://github.com/dusty369289/PieRebalancer) — Portfolio Discord Bot
+### PieRebalancer — Portfolio Discord Bot *(private repo)*
 > Python | Discord API | Finance
 
 Discord bot that monitors a Trading212 investment pie and notifies when allocations drift out of balance.
