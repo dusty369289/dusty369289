@@ -88,9 +88,4 @@ Other          Cryptography  ·  Networking  ·  Web Scraping  ·  Discord Bots 
 
 ## Challenges & Problem Solving
 
-I regularly work through algorithmic and security challenges to stay sharp:
-
-- [Advent of Code](https://github.com/dusty369289/AdventOfCode2024) (2023, 2024)
-- [Everybody Codes](https://github.com/dusty369289/EverybodyCodes)
-- [CryptoPals](https://github.com/dusty369289/CryptoPals) — cryptography challenge sets
-- [LeetCode Solutions](https://github.com/dusty369289/LeetCode-Solutions)
+I regularly work through algorithmic and security challenges to stay sharp — including Advent of Code, Everybody Codes, CryptoPals, and LeetCode.
